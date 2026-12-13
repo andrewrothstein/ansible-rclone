@@ -1,6 +1,6 @@
 ---
 # defaults file for rclone
-rclone_ver: 1.76.0
+rclone_ver: 1.76.1
 rclone_parent_install_dir: /usr/local
 rclone_os_map:
   Linux: linux
@@ -1927,3 +1927,61 @@ rclone_checksums:
     windows-amd64: sha256:8b4fd2737ade4e70c057ef4a49deb7cffe94b0fb9d7587c189d149823f21a1dc
     # https://github.com/rclone/rclone/releases/download/v1.76.0/rclone-v1.76.0-windows-arm64.zip
     windows-arm64: sha256:c406c8a69a5a408e50624aa990fbb0a6266b3a4e83782a94de3cb96f50f86f10
+  # https://github.com/rclone/rclone/releases/download/v1.76.1/SHA256SUMS
+  1.76.1:
+    # https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-freebsd-386.zip
+    freebsd-386: sha256:22f3db90edfb60482d6d9ee2529badd38923864b3c8481b808cd8329df6b4575
+    # https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-freebsd-amd64.zip
+    freebsd-amd64: sha256:6016a4f36f51eb5ac1a8a7c8017bcdc8110110cd9d5c877e3ba298daf5bc75c8
+    # https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-freebsd-arm-v6.zip
+    freebsd-arm-v6: sha256:3d944840c62d7db95fc328dcb128fb582489ca89234deb40ddc301a93ee5e23e
+    # https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-freebsd-arm-v7.zip
+    freebsd-arm-v7: sha256:61dd2c78548f821cbe56e7a11869849bf25977d86dc4ab11b0c84db139ade58e
+    # https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-freebsd-arm.zip
+    freebsd-arm: sha256:595205feadecc8d281be7bfa2214c1d1d6a2bf7d44c443b4aedefaa1e4593e32
+    # https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-linux-386.zip
+    linux-386: sha256:a0fce142e66a6f380e1dfde7810d0ab37e8f5bc0399897491f4f208c555969c7
+    # https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-linux-amd64.zip
+    linux-amd64: sha256:76e009a1d5d9325eeec3f9e0f6140c48f7b06a8cc66cec4d8ce8f1024ffa6c31
+    # https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-linux-arm64.zip
+    linux-arm64: sha256:3eef4b7ed3f71f9d8c37ab63939caafb35f61441819bb91c53b4ce5c1181c698
+    # https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-linux-arm.zip
+    linux-arm: sha256:ddb2e46c2c69b53ee7dc055da6a460e0e7c5b44eca47183ef638a672699f896a
+    # https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-linux-arm-v6.zip
+    linux-arm-v6: sha256:41497c1a2dca09a4119bef499d2810899b41cece632fc972979a6fca55df129b
+    # https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-linux-arm-v7.zip
+    linux-arm-v7: sha256:e50314809549402de2f8aa6173fb48d31af0f0c3bb05abebdd8a4cdbc3c5c05d
+    # https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-linux-mipsle.zip
+    linux-mipsle: sha256:9c4ef31bb2d7560efae465a2f349bb63f9f5a585545aa8b1e3170856fccebbce
+    # https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-linux-mips.zip
+    linux-mips: sha256:3bd454ff5511ca95f0073de8e37b7309b1bb2572529b6e99af577753d57cdd08
+    # https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-netbsd-386.zip
+    netbsd-386: sha256:d41f21e400ef84736632555eef4c6e2431b0771097d080dfd0bbebbef277311f
+    # https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-netbsd-amd64.zip
+    netbsd-amd64: sha256:464b5e05237feafdf0b6ae4478e5bfd81a266fb83ebd3d9652a6a5e098d44bc4
+    # https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-netbsd-arm-v6.zip
+    netbsd-arm-v6: sha256:b82a55bef54cffce8c5b290a99e4df10e9afb1b0419360181ff9543a5417fa78
+    # https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-netbsd-arm-v7.zip
+    netbsd-arm-v7: sha256:07a061eb211dd4362aea2db52d00b21ea774c8c622684fb1f3e984d19c7e8eb4
+    # https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-netbsd-arm.zip
+    netbsd-arm: sha256:6bd1f5f679c9d4111cfcff8b1374c40a30aaed8d4d6d78eb626b9fd58d9bdcdb
+    # https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-openbsd-386.zip
+    openbsd-386: sha256:49ec23628d017012aed2490935f81996c85fc5899900987139a599c7291a9710
+    # https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-openbsd-amd64.zip
+    openbsd-amd64: sha256:e5e1edde4655c196fc2e628475e318a94fab392da9e661179674d3340418a5be
+    # https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-osx-amd64.zip
+    osx-amd64: sha256:e87e6578a46f1f4fc6c47f06cc998b738c6ef4499ead8409f1a85fef63386213
+    # https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-osx-arm64.zip
+    osx-arm64: sha256:f8a11796fca19cf93e8f2ea9975c63ce976b48975af3f3ccf734441479eac292
+    # https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-plan9-386.zip
+    plan9-386: sha256:e1368784a11f391ddba6e80b87c429080ee9f437c9c942a1010674f7c7b10b64
+    # https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-plan9-amd64.zip
+    plan9-amd64: sha256:f5c5bd9ceae9a30acf96daf64ed8549f0f2bd57dd196c609199e320bf0918fba
+    # https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-solaris-amd64.zip
+    solaris-amd64: sha256:9097603d5099b7bbb918abf813bb51c5074d2e36afeeffe667716c9e978e77e7
+    # https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-windows-386.zip
+    windows-386: sha256:7c54d5f4bbce65d766e6d407787ac0d6685ee7d8c7eeb5a488840463865ca812
+    # https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-windows-amd64.zip
+    windows-amd64: sha256:dd427474e0cdb8bf1461c742340c893f153ec7bede92e5c1c80659248ec1dfa8
+    # https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-windows-arm64.zip
+    windows-arm64: sha256:66b5f01604aa913284689a6b0c1111523c4d8317d47650232cf995a9fe50f805
